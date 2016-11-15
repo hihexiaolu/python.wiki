@@ -17,3 +17,20 @@ def test_answer():
 
 pytest.main('sample.py')
 ```````
+##1.5一个类中多个测试
+```````
+import pytest
+
+
+class TestClass:
+    def test_one(self):
+        x = "this"
+        assert 'h' in x
+
+    def test_two(self):
+        x = "hello"
+        assert hasattr(x, 'hello')
+
+
+pytest.main('sample.py')
+```````
