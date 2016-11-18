@@ -62,3 +62,11 @@ pytest --pastebin=all #所有的测试日志
 ```````
 pytest.main('--pastebin=failed sample.py')
 ```````
+#  pytest 第三章
+##3.4 使用显式文本对比
+```````
+def test_set_comparison():
+set1 = set("1308")
+set2 = set("8035")
+assert set1 == set2
+```````
